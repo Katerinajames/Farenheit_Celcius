@@ -1,18 +1,23 @@
-def fahr(c):
-    fahrenheit = 9/5*c+32
-    return fahrenheit
+def to_fahrenheit(celsius):
+    return 9/5 * celsius + 32
 
-def cel(c):
-    celsius = 5.0 / 9.0 * ( c - 32 );
-    return celsius
+def to_celsius(fahrenheit):
+    return 5/9 * (fahrenheit - 32)
 
 
-c=float(input("Enter temperature degrees \n"))
 
-string=input("Enter the equivalent temperature you wish to calculate \n") 
+temp = float(input("Enter the temperature: "))
 
-if string=="Farenheit":
-	print ("The temperature in Farenheit scale is %.2f"%( fahr(c)))
 
-if string=="Celcius":
-    print ("The temperature in Celcius scale is %.2f"%cel(c))
+scale = input("Convert to (Celsius / Fahrenheit): ").strip().lower()
+
+if scale in ["fahrenheit", "f"]:
+    result = to_fahrenheit(temp)
+    print(f"The temperature in Fahrenheit is {result:.2f}")
+
+elif scale in ["celsius", "c"]:
+    result = to_celsius(temp)
+    print(f"The temperature in Celsius is {result:.2f}")
+
+else:
+    print("Invalid scale! Please enter 'Celsius' or 'Fahrenheit'.")
