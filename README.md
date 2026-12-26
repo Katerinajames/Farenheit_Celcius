@@ -1,5 +1,36 @@
-With the help of this program we convert Celcius degrees into Farenheit degrees  using the following formula  
 
-F = 9/5* C + 32
- 
-When we execute  temperature_conversions.py we understand that the user can enter temperature degrees and additionaly he can choose the temperature scale he wishes in order to calculate the equivalent degrees 
+# Celsius to Fahrenheit Converter
+
+A simple Python program that converts temperatures from Celsius to Fahrenheit for values ranging from 1°C to 100°C.
+
+## Formula
+
+The conversion uses the standard formula:
+
+\[
+F = \frac{9}{5} \times C + 32
+\]
+
+## How to Run
+
+1. Make sure you have Python 3 installed.
+2. Save the code in a file named `celsius_to_fahrenheit.py`.
+3. Run it with:
+
+```bash
+python celsius_to_fahrenheit.py
+
+
+Example Output
+
+Celsius   Fahrenheit
+1         33.8
+2         35.6
+3         37.4
+...
+100       212.0
+
+Notes
+
+    The program prints temperatures from 1°C to 100°C.
+    Fahrenheit values are displayed with one decimal place.
